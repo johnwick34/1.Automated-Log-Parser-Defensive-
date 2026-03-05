@@ -1,0 +1,4 @@
+# Threat Intel Blocklist generated on 2026-03-06 03:11:19
+# Threshold used: 5 failed attempts
+
+deny 203.0.113.42; # Failed logins: 6
